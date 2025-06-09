@@ -2,6 +2,10 @@
 npm i pita-css
 ```
 
+[プレビューサイト](https://pita-css-preview.pages.dev/)
+
+![image](https://github.com/user-attachments/assets/26dddb54-c748-4fe9-bde1-827b10ace238)
+
 # 概要
 ドキュメント型のサイトに特化したClassレスな思想がベースの「Classレス」、「低水準のClass」「ドキュメント型サイトにあったら嬉しいJS」が内包されたCSSフレームワークです。そこまでドキュメントにコストを割かない(割けない)ユーザーに最適です。
 
